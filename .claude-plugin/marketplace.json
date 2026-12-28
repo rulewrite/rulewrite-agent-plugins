@@ -98,6 +98,15 @@
       },
       "description": "Claude Code가 조사·어미가 빠진 기계 한국어 대신 명확하고 자연스러운 한국어로 답하게 하는 output-style — 코딩 지침을 유지하는 판과 뺀 판 두 가지",
       "category": "productivity"
+    },
+    {
+      "name": "andrej-karpathy-skills",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/multica-ai/andrej-karpathy-skills.git"
+      },
+      "description": "안드레이 카파시가 짚은 LLM 코딩 실수를 줄이는 행동 지침 — 코딩 전 가정 드러내기, 단순함 우선, 요청 범위만 수정, 검증 기준을 세우고 반복",
+      "category": "productivity"
     }
   ]
 }
